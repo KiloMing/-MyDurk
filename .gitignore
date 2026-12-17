@@ -1,0 +1,35 @@
+# CMake / C++ / ROS 2
+build/
+cmake-build-*/
+install/
+log/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+*.o
+*.so
+*.dylib
+*.a
+*.exe
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# Rust
+target/
+# Local configuration, credentials and large runs
+.env
+.env.*
+!.env.example
+*.local.yaml
+*.local.toml
+runs/
+checkpoints/
+*.img
+*.img.xz
+*.bag
+*.mcap
+.DS_Store
+.idea/
