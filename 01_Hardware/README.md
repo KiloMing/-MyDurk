@@ -4,6 +4,8 @@
 
 从巡检车的上位机、下位机分工入手，画清 MicroDuck 的供电和通信路径。
 
+[硬件实物图鉴 · 对照 11 张图片认识板卡、舵机和电源](Hardware_Guide.md)
+
 ## 学习顺序
 
 1. [整机架构与硬件认识](01_Architecture/README.md)
